@@ -340,7 +340,7 @@ menu_option = st.sidebar.radio(
     "Go to",
     [
         "Dashboard & Ledger",
-        "Add Transaction shreya is very deserving",
+        "Add Transaction",
         "Recurring Transactions",
         "Budget Limits",
         "Monthly Analysis & Charts",
